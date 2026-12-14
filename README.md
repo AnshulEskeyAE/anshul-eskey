@@ -6,7 +6,7 @@ I am an undergraduate student in Chemical Engineering at the Indian Institute of
 
 ## Portfolio Website
 
-* **Live Demo:** [anshul-eskey.vercel.app](https://anshul-eskey.vercel.app) *(Update this link once your Vercel deployment URL is generated)*
+* **Live Demo:** [anshul-eskey.vercel.app](https://anshul-eskey.vercel.app/#/))
 * **Purpose:** This website serves as a consolidated workspace and case study repository. It hosts long-form research, GTM strategies, and product analytics studies.
 * **What Visitors Can Explore:**
   * **Interactive Case Studies:** Grounded product reviews covering retention, growth mechanics, and operational strategies.
